@@ -1,0 +1,3 @@
+ro.vendor.transsion.backlight_hal.optimization=1
+persist.sys.phh.backlight.scale=0
+persist.sys.qcom-brightness=-1
